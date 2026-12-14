@@ -1,0 +1,67 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Courier New' monospace;
+    text-align: center;
+}
+
+h1 {
+    font-size: 42px;
+    letter-spacing: 10px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.elements, .attributes {
+    width: 180px;
+    padding: 20px;
+    background-color: #0d0c0c;
+    border: 1px solid purple;
+}
+
+button {
+    display: block;
+    width: 100%;
+    background-color: black;
+    color: whitesmoke;
+    border: 1px solid purple;
+    padding: 15px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    cursor: pointer;
+} 
+
+button:hover {
+    background-color: #5cc3ff;
+}
+
+input {
+    width: 100%;
+    accent-color: teal;
+    cursor: pointer;
+}
+
+canvas {
+    border: 1px solid purple;
+}
+
+.statement {
+    max-width: 700px;
+    margin: 50px;
+    padding: 20px;
+    text-align: left;
+    line-height: 1.5;
+}
+
+.statement h2 {
+    letter-spacing: 3px;
+}
+
+.statement a {
+    color: purple;
+}

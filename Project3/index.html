@@ -9,6 +9,50 @@
     <h1>Aura Creator</h1>
     <p>Create your own character aura</p>
 
+    <div class="menu">
+
+        <div class="elements">
+            <h2>Elements</h2>
+
+            <button onclick="auraType = 1; auraSound()">Fire</button>
+            <button onclick="auraType = 2; auraSound()">Lightning</button>
+            <button onclick="auraType = 3; auraSound()">Water</button>
+            <button onclick="auraType = 4; auraSound()">Wind</button>
+        </div>
+        
+        <div id="canvas-container"></div>
+
+        <div class="attributes">
+            <h2>Attributes</h2>
+
+            <p>Speed</p>
+            <input type="range" min="0.5" max="3" step="0.1"
+                value="1" oninput="auraSpeed = Number(this.value)">
+
+            <p>Size</p>
+            <input type="range" min="0.5" max="2" step="0.1"
+                value="1" oninput="auraSize = Number(this.value)">
+
+            <p>Intensity</p>
+            <input type="range" min="0.5" max="3" step="0.1"
+                value="1" oninput="auraIntensity = Number(this.value)">
+        </div>
+    </div>
+
+     <p>Hold [ SPACE ] to power up!</p>
+
+     <div class="statement">
+        <h2>Artist Statement</h2>
+        <p>Aura Creator is an interactive character builder inspired by anime battle scenes and video game character customizaiton. I wanted to create something where users could personalize their own character's aura. Each element has its own animation and sound, and the attribute sliders allow the user to customize the aura to their liking. I designed the character as a stick figure to resemble modern games and animations found on social media that depict stick figures battling each other with their own unique abilities.</p>
+
+        <h2>References</h2>
+        <p>Fire Sound: <a href="URL">https://pixabay.com/sound-effects/fire-sound-efftect-21991/</a></p>
+        <p>Lightning Sound: <a href="URL">https://pixabay.com/sound-effects/film-special-effects-electricity-crackling-with-hight-pitch-32944/</a></p>
+        <p>Water Sound: <a href="URL">https://pixabay.com/sound-effects/nature-waterfall-in-the-mountains-nature-sound-161925/</a></p>
+        <p>Wind Sound: <a href="URL">https://pixabay.com/sound-effects/nature-blizzard-wind-463217/</a></p>
+     </div>
+
     <script src="sketch.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.11/addons/p5.sound.min.js"></script>
 </body>
-</html>
+</html>     
